@@ -1,0 +1,42 @@
+.container {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 20px;
+  text-align: center;
+}
+
+.title {
+  font-size: 32px;
+  color: #202329;
+  margin-bottom: 16px;
+}
+
+.text {
+  font-size: 18px;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.button {
+  display: inline-block;
+  padding: 12px 24px;
+  background-color: #97ce4c;
+  color: #202329;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+.button:hover {
+  background-color: #82b83a;
+}
+
+@media (max-width: 600px) {
+  .title {
+    font-size: 24px;
+  }
+  .text {
+    font-size: 16px;
+  }
+}
